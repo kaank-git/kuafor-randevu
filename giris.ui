@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>giris</class>
+  <widget class="QWidget" name="Login">
+    <property name="windowTitle">
+      <string>Yasin Çetin Kuaför</string>
+    </property>
+    <layout class="QVBoxLayout" name="duzen200">
+      <property name="spacing">
+        <number>10</number>
+      </property>
+      <property name="leftMargin">
+        <number>18</number>
+      </property>
+      <property name="rightMargin">
+        <number>18</number>
+      </property>
+      <property name="topMargin">
+        <number>18</number>
+      </property>
+      <property name="bottomMargin">
+        <number>18</number>
+      </property>
+      <item>
+        <layout class="QHBoxLayout" name="duzen201" stretch="0,1">
+          <property name="spacing">
+            <number>10</number>
+          </property>
+          <item>
+            <widget class="QLabel" name="mark">
+              <property name="text">
+                <string>YC</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QLabel" name="brand">
+              <property name="text">
+                <string>Yasin Çetin Kuaför</string>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <widget class="QTabWidget" name="girisTabs">
+          <widget class="QWidget" name="oturum">
+            <attribute name="title">
+              <string>Giriş yap</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="duzen202">
+              <property name="spacing">
+                <number>10</number>
+              </property>
+              <item>
+                <widget class="QLabel" name="baslikGiris">
+                  <property name="text">
+                    <string>Hoş geldin</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="label7">
+                  <property name="text">
+                    <string>Telefon</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLineEdit" name="phone">
+                  <property name="placeholderText">
+                    <string>05xx xxx xx xx</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="label8">
+                  <property name="text">
+                    <string>Parola</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLineEdit" name="password">
+                  <property name="placeholderText">
+                    <string>Parolanız</string>
+                  </property>
+                  <property name="echoMode">
+                    <enum>QLineEdit::Password</enum>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="login">
+                  <property name="text">
+                    <string>Giriş yap</string>
+                  </property>
+                </widget>
+              </item>
+            </layout>
+          </widget>
+          <widget class="QWidget" name="kayit">
+            <attribute name="title">
+              <string>Kayıt ol</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="duzen203">
+              <property name="spacing">
+                <number>10</number>
+              </property>
+              <item>
+                <widget class="QLabel" name="baslikKayit">
+                  <property name="text">
+                    <string>Müşteri hesabı oluştur</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLineEdit" name="first">
+                  <property name="placeholderText">
+                    <string>Ad</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLineEdit" name="last">
+                  <property name="placeholderText">
+                    <string>Soyad</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLineEdit" name="mobile">
+                  <property name="placeholderText">
+                    <string>Telefon • 05xx xxx xx xx</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLineEdit" name="secret">
+                  <property name="placeholderText">
+                    <string>Parola • en az 6 karakter</string>
+                  </property>
+                  <property name="echoMode">
+                    <enum>QLineEdit::Password</enum>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLineEdit" name="repeat">
+                  <property name="placeholderText">
+                    <string>Parola tekrarı</string>
+                  </property>
+                  <property name="echoMode">
+                    <enum>QLineEdit::Password</enum>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="register">
+                  <property name="text">
+                    <string>Hesap oluştur</string>
+                  </property>
+                </widget>
+              </item>
+            </layout>
+          </widget>
+        </widget>
+      </item>
+    </layout>
+  </widget>
+  <resources />
+  <connections />
+</ui>

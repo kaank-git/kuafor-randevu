@@ -1,0 +1,306 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>musteri</class>
+  <widget class="QWidget" name="musteri">
+    <property name="windowTitle">
+      <string>Yasin Çetin Kuaför</string>
+    </property>
+    <layout class="QVBoxLayout" name="duzen204">
+      <property name="spacing">
+        <number>10</number>
+      </property>
+      <property name="leftMargin">
+        <number>18</number>
+      </property>
+      <property name="rightMargin">
+        <number>18</number>
+      </property>
+      <property name="topMargin">
+        <number>18</number>
+      </property>
+      <property name="bottomMargin">
+        <number>18</number>
+      </property>
+      <item>
+        <layout class="QHBoxLayout" name="duzen205" stretch="0,1,0,0">
+          <property name="spacing">
+            <number>10</number>
+          </property>
+          <item>
+            <widget class="QLabel" name="mark">
+              <property name="text">
+                <string>YC</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QLabel" name="brand">
+              <property name="text">
+                <string>Yasin Çetin Kuaför</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QLabel" name="account">
+              <property name="text">
+                <string>Kullanıcı</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="logout">
+              <property name="text">
+                <string>Çıkış</string>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <widget class="QTabWidget" name="tabs">
+          <widget class="QWidget" name="Book">
+            <attribute name="title">
+              <string>Randevu al</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="duzen206">
+              <property name="spacing">
+                <number>10</number>
+              </property>
+              <item>
+                <layout class="QHBoxLayout" name="duzen207" stretch="46,54">
+                  <property name="spacing">
+                    <number>10</number>
+                  </property>
+                  <item>
+                    <widget class="QFrame" name="hizmetler">
+                      <layout class="QVBoxLayout" name="duzen208">
+                        <property name="spacing">
+                          <number>10</number>
+                        </property>
+                        <item>
+                          <widget class="QLabel" name="baslikhizmetler">
+                            <property name="text">
+                              <string>Hizmet seç</string>
+                            </property>
+                          </widget>
+                        </item>
+                        <item>
+                          <widget class="QLineEdit" name="ara">
+                            <property name="placeholderText">
+                              <string>Hizmet ara</string>
+                            </property>
+                            <property name="clearButtonEnabled">
+                              <bool>true</bool>
+                            </property>
+                          </widget>
+                        </item>
+                        <item>
+                          <widget class="QListWidget" name="services" />
+                        </item>
+                        <item>
+                          <widget class="QLabel" name="label15">
+                            <property name="text">
+                              <string>Birden fazla hizmet seçebilirsin.</string>
+                            </property>
+                          </widget>
+                        </item>
+                      </layout>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QFrame" name="saatler">
+                      <layout class="QVBoxLayout" name="duzen209">
+                        <property name="spacing">
+                          <number>10</number>
+                        </property>
+                        <item>
+                          <widget class="QLabel" name="basliksaatler">
+                            <property name="text">
+                              <string>Gün ve saat</string>
+                            </property>
+                          </widget>
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="duzen210">
+                            <property name="spacing">
+                              <number>10</number>
+                            </property>
+                            <item>
+                              <widget class="QPushButton" name="rBugun">
+                                <property name="text">
+                                  <string>Bugün</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="rYarin">
+                                <property name="text">
+                                  <string>Yarın</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QDateEdit" name="bookDate">
+                                <property name="calendarPopup">
+                                  <bool>true</bool>
+                                </property>
+                                <property name="displayFormat">
+                                  <string>dd.MM.yyyy</string>
+                                </property>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <widget class="QComboBox" name="staff" />
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="duzen211" stretch="1,0">
+                            <property name="spacing">
+                              <number>10</number>
+                            </property>
+                            <item>
+                              <widget class="QLabel" name="bosSaat">
+                                <property name="text">
+                                  <string>Uygun saatler</string>
+                                </property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="bookRefresh">
+                                <property name="text">
+                                  <string>Yenile</string>
+                                </property>
+                              </widget>
+                            </item>
+                          </layout>
+                        </item>
+                        <item>
+                          <widget class="QLabel" name="saatYok">
+                            <property name="text">
+                              <string>Hizmet seçince boş saatler burada görünür.</string>
+                            </property>
+                          </widget>
+                        </item>
+                        <item>
+                          <widget class="QPushButton" name="ilkGun">
+                            <property name="text">
+                              <string>İlk boş günü bul</string>
+                            </property>
+                          </widget>
+                        </item>
+                        <item>
+                          <widget class="QListWidget" name="slots" />
+                        </item>
+                        <item>
+                          <widget class="QLineEdit" name="note">
+                            <property name="placeholderText">
+                              <string>Notunuz (isteğe bağlı)</string>
+                            </property>
+                          </widget>
+                        </item>
+                      </layout>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+              <item>
+                <widget class="QFrame" name="onay">
+                  <layout class="QVBoxLayout" name="duzen212">
+                    <property name="spacing">
+                      <number>10</number>
+                    </property>
+                    <item>
+                      <layout class="QHBoxLayout" name="duzen213" stretch="1,0">
+                        <property name="spacing">
+                          <number>10</number>
+                        </property>
+                        <item>
+                          <widget class="QLabel" name="summary">
+                            <property name="text">
+                              <string>Hizmet seçin</string>
+                            </property>
+                            <property name="wordWrap">
+                              <bool>true</bool>
+                            </property>
+                          </widget>
+                        </item>
+                        <item>
+                          <widget class="QPushButton" name="bookSave">
+                            <property name="text">
+                              <string>Randevuyu kaydet</string>
+                            </property>
+                          </widget>
+                        </item>
+                      </layout>
+                    </item>
+                  </layout>
+                </widget>
+              </item>
+            </layout>
+          </widget>
+          <widget class="QWidget" name="Mine">
+            <attribute name="title">
+              <string>Randevularım</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="duzen214">
+              <property name="spacing">
+                <number>10</number>
+              </property>
+              <item>
+                <layout class="QHBoxLayout" name="duzen215" stretch="1,0">
+                  <property name="spacing">
+                    <number>10</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="baslikYakin">
+                      <property name="text">
+                        <string>Yaklaşan randevular</string>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QPushButton" name="mineRefresh">
+                      <property name="text">
+                        <string>Yenile</string>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+              <item>
+                <widget class="QTableWidget" name="nextTable" />
+              </item>
+              <item>
+                <layout class="QHBoxLayout" name="duzen216" stretch="1,0">
+                  <property name="spacing">
+                    <number>10</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="baslikGecmis">
+                      <property name="text">
+                        <string>Geçmiş işlemler</string>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QPushButton" name="iptal">
+                      <property name="text">
+                        <string>Seçili randevuyu iptal et</string>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+              <item>
+                <widget class="QTableWidget" name="past" />
+              </item>
+            </layout>
+          </widget>
+        </widget>
+      </item>
+    </layout>
+  </widget>
+  <resources />
+  <connections />
+</ui>

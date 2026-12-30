@@ -1,0 +1,7 @@
+__pycache__/
+*.db*
+*.sqlite*
+.venv/
+.env*
+.idea/
+*.log

@@ -1,0 +1,79 @@
+QWidget {
+    color:#213630;
+    font: 14px "Segoe UI", "DejaVu Sans";
+}
+QWidget#musteri, QWidget#yonetici, QWidget#Login {background:#f4f5ef;}
+QLabel#mark {
+    background:#164c40; color:#ffffff; font-size:16px; font-weight:700;
+    padding:10px; border-radius:12px;
+}
+QLabel#brand {font-size:21px; font-weight:700;}
+QLabel#account, QLabel#label15, QLabel#adetBilgi, QLabel#serviceInfo {color:#586c65;}
+QLabel[objectName^="baslik"] {font-size:19px; font-weight:700; padding:3px 0;}
+QLabel#total {font-size:23px; font-weight:700; color:#154a3e;}
+QLabel#summary, QLabel#info {font-size:15px; font-weight:600;}
+QLabel#totals, QLabel#change, QLabel#kasaOzet, QLabel#alert, QLabel#bilgi {
+    background:#e3f0e6; color:#245448; padding:9px; border-radius:8px; font-weight:600;
+}
+QLabel#alert, QLabel#change, QLabel#bilgi {background:#fff2d9; color:#794619;}
+QTabWidget::pane {border:none; top:0;}
+QTabBar::tab {
+    background:#e6ebe4; color:#445a52; border-radius:10px;
+    padding:11px 16px; margin-right:4px; min-width:112px; font-weight:500;
+}
+QTabBar::tab:selected { background:#193e35; color:white;}
+QTabBar::tab:!selected:hover {background:#dae5dc;}
+QFrame#hizmetler,QFrame#saatler,QFrame#onay,QFrame#islem,QFrame#urunSec,QFrame#sepet {
+    background:white; border:1px solid #dae3dc; border-radius:15px; padding:7px;
+}
+QGroupBox {
+    background:white; border:1px solid #dae3dc; border-radius:12px;
+    padding:24px 5px 5px; margin-top:10px; font-weight:bold;
+}
+QGroupBox::title {subcontrol-origin:margin;left:14px;top:6px; padding:0 5px;}
+QPushButton {
+    background:#e9eeea; color:#2a5045; border:1px solid #dce6df;
+    padding:9px 14px; border-radius:9px; font-weight:600;
+}
+QPushButton:hover {background:#dceae2;}
+QPushButton:pressed {background:#c5ddd2;}
+QPushButton#login,QPushButton#register,QPushButton#servicesSave,QPushButton#productsSave,
+QPushButton#staffSave,QPushButton#receive,QPushButton#done,QPushButton#pay,QPushButton#bookSave {
+    color:white; background:#126754; padding:12px 22px; border:none; font-size:15px;
+}
+QPushButton#login:hover,QPushButton#register:hover,QPushButton#done:hover,QPushButton#pay:hover,
+QPushButton#bookSave:hover {background:#084d3e;}
+QPushButton#cancel,QPushButton#iptal {color:#9a4138;background:#fff1ea;border-color:#f5ddd7;}
+QPushButton#bekleyen {background:#ffdf9c;color:#533c17;border:none;}
+QPushButton:checked {background:#d7eee2;border:1px solid #16735c;color:#135244;}
+QPushButton:disabled,QPushButton#done:disabled,QPushButton#pay:disabled,QPushButton#bookSave:disabled,
+QPushButton#cancel:disabled,QPushButton#iptal:disabled {background:#e7eae6;color:#83908a;border-color:#e7eae6;}
+QLineEdit,QAbstractSpinBox,QComboBox {
+    background:white; border:1px solid #ccd8d1; border-radius:8px;
+    padding:7px; min-height:19px; selection-background-color:#187960;
+}
+QLineEdit:focus,QAbstractSpinBox:focus,QComboBox:focus {border-color:#187960;}
+QListWidget,QTableWidget {
+    background:white; alternate-background-color:#f8faf8; border:1px solid #e1e7e2;
+    border-radius:9px; gridline-color:#e9eee9; outline:none; padding:3px;
+    selection-background-color:#d5ecdf; selection-color:#193e35;
+}
+QListWidget::item {padding:7px; border-radius:7px;}
+QListWidget::item:hover {background:#f2f6f3;}
+QListWidget::item:selected {background:#d7ede1;color:#154c3e;}
+QListWidget#services,QListWidget#product,QListWidget#slots {border:none; padding:0;}
+QListWidget#services::item,QListWidget#product::item,QListWidget#slots::item {
+    background:#f3f6f3; border:1px solid #edf0ec; padding:10px; border-radius:9px;
+}
+QListWidget#services::item:hover,QListWidget#product::item:hover,QListWidget#slots::item:hover {background:#e4f1e8;}
+QListWidget#services::item:selected,QListWidget#slots::item:selected {background:#d7ede1;color:#104c3c;border:1px solid #3a9073;}
+QHeaderView::section {background:#e7eee9; color:#345448; font-weight:600; padding:8px; border:none;}
+QTableWidget::item {padding:4px;}
+QScrollBar:vertical {background:#f4f5ef;width:10px;margin:0;}
+QScrollBar::handle:vertical {background:#b8c9c0;min-height:28px;border-radius:5px;}
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical {height:0;}
+QFrame#bosGun {background:white; border:1px solid #dae3dc; border-radius:15px; padding:25px;}
+QLabel#bosMesaj {font-size:22px; font-weight:600; color:#476259;}
+QLabel#saatYok,QLabel#sepetBos {font-size:15px; color:#677b73; background:#f5f7f3; padding:18px; border-radius:10px;}
+QPushButton#sonraki {padding:16px; background:#dbf0e5;}
+QPushButton#sonraki:hover {background:#c7e9d9;}
